@@ -1,7 +1,7 @@
 # 🚀 SharpeLens
 ### Modern Portfolio Theory meets Python-driven Data Science
 
-**QuantPort-Optimizer** is a quantitative finance tool designed to build, simulate, and optimize investment portfolios using the **Modern Portfolio Theory (MPT)**. Focusing on high-volatility assets like **NVDA, AAPL, and MSTR**, this tool helps investors find the "Sweet Spot" between risk and return.
+**SharpeLens** is a quantitative finance tool designed to build, simulate, and optimize investment portfolios using the **Modern Portfolio Theory (MPT)**. Focusing on high-volatility assets like **NVDA, AAPL, and MSTR**, this tool helps investors find the "Sweet Spot" between risk and return.
 
 ---
 
